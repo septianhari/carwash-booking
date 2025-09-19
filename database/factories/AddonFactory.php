@@ -1,0 +1,26 @@
+<?php
+
+namespace Database\Factories;
+
+use Illuminate\Database\Eloquent\Factories\Factory;
+
+/**
+ * @extends \Illuminate\Database\Eloquent\Factories\Factory<\App\Models\Addon>
+ */
+class AddonFactory extends Factory
+{
+    /**
+     * Define the model's default state.
+     *
+     * @return array<string, mixed>
+     */
+    public function definition(): array
+    {
+        return [
+            //
+            'name' => fake()->randomElement(['Fogging','Wax','Vacuum Interior']),
+            'description' => fake()->sentence(),
+            'price' => fake()->numberBetween(10000,70000),
+        ];
+    }
+}
